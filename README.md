@@ -86,6 +86,62 @@ Development is managed through Jira using a Scrum workflow.
 
 ## Getting Started
 
+## Getting Started
+
+### Prerequisites
+
+- Node.js 26.15.0
+- npm 11.21.3
+- Git
+
+### Local Development
+
+```bash
+git clone https://github.com/pjoyjr/pizza-ops.git
+cd pizza-ops/frontend
+npm ci
+npm start
+```
+
+Open http://localhost:4200 in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Unit Testing
+
+```bash
+npm test -- --watch=false
+```
+
+### Available Routes
+
+| Route | Workstation |
+|---|---|
+| `/` | Redirects to `/pos` |
+| `/pos` | CSR / Point of Sale |
+| `/kitchen` | Kitchen Display System |
+| `/manager` | Manager Workstation |
+
+### Current Development Status
+
+Sprint 1 — Application Foundation
+
+- Angular 22 initialized
+- Angular Material installed
+- Standalone components
+- Strict TypeScript and template checking
+- Feature-first architecture
+- Lazy-loaded workstation routes
+- SCSS styling
+- Unit testing configured
+- Production build verified
+
+The workstation pages currently serve as placeholders. Backend services, database integration, and Docker containerization are planned for Sprint 2.
+
 **Status:** Early development — Sprint 1.
 
 The repository is currently being initialized. Application installation and execution instructions will be added as development progresses.
