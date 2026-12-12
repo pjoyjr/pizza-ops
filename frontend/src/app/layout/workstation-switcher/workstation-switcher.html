@@ -1,0 +1,12 @@
+<nav class="workstation-switcher" aria-label="Workstation navigation">
+  @for (workstation of workstations; track workstation.route) {
+    <a
+      [routerLink]="workstation.route"
+      routerLinkActive="active"
+      ariaCurrentWhenActive="page"
+      class="workstation-link"
+    >
+      {{ workstation.label }}
+    </a>
+  }
+</nav>

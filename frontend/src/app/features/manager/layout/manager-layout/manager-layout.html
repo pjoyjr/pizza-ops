@@ -1,0 +1,30 @@
+<div class="manager-layout">
+  <aside class="manager-sidebar">
+    <h2 class="sidebar-title">Management</h2>
+
+    <nav class="manager-navigation" aria-label="Manager navigation">
+      @for (item of navigationItems; track item.route) {
+        @if (item.available) {
+          <a
+            [routerLink]="item.route"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: true }"
+            ariaCurrentWhenActive="page"
+            class="manager-link"
+          >
+            {{ item.label }}
+          </a>
+        } @else {
+          <span class="manager-link disabled" aria-disabled="true">
+            {{ item.label }}
+            <small>Coming soon</small>
+          </span>
+        }
+      }
+    </nav>
+  </aside>
+
+  <section class="manager-content">
+    <router-outlet />
+  </section>
+</div>

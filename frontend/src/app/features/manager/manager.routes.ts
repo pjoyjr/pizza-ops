@@ -4,6 +4,15 @@ export const MANAGER_ROUTES: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./pages/manager-page/manager-page').then(m => m.ManagerPage)
+      import('./layout/manager-layout/manager-layout')
+        .then(m => m.ManagerLayout),
+    children: [
+      {
+        path: '',
+        loadComponent: () =>
+          import('./pages/manager-page/manager-page')
+            .then(m => m.ManagerPage)
+      }
+    ]
   }
 ];
